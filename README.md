@@ -8,7 +8,8 @@ Lean 4 checks of finite, algebraic and scalar steps in the paper
 > (arXiv:2611.23014).
 
 The book has its own site: <https://chenle02.github.io/stratonovich-ham-second-moment/>.
-Its releases are archived on Zenodo: [doi:10.5281/zenodo.24342309](https://doi.org/10.5281/zenodo.24342309) (all versions).
+Its releases are archived on Zenodo: [doi:10.5281/zenodo.24342309](https://doi.org/10.5281/zenodo.24342309) (all versions);
+release 1.2.0, which pins this companion's `v0.11.0` in its Appendices F and G, is [doi:10.5281/zenodo.24487740](https://doi.org/10.5281/zenodo.24487740).
 
 [![Lean](https://img.shields.io/badge/Lean-v4.35.0-153e63)](lean-toolchain)
 [![Mathlib](https://img.shields.io/badge/Mathlib-56a0058-153e63)](https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679)
@@ -108,7 +109,10 @@ its `history/commit-map.tsv` translates original-history revisions,
 including the manuscript revisions named in this README, to public commits.
 Every TeX file of the manuscript (135 files) is byte-identical in `edf7085f`
 and in `18eef2e33331`, so the line citations read the same in the public
-history. Version 1 of the arXiv preprint 2611.23014 is the book's release
+history. The book's release 1.2.0
+([doi:10.5281/zenodo.24487740](https://doi.org/10.5281/zenodo.24487740)) pins this companion's
+`v0.11.0` and moves no line the companion cites (see `book_release_notes` in
+[provenance/manuscript-anchor.json](provenance/manuscript-anchor.json)). Version 1 of the arXiv preprint 2611.23014 is the book's release
 1.0.0; [coverage.yaml](coverage.yaml) pins the release 1.1.3 that the
 citations follow (commit and SHA-256 of the book PDF at the tag).
 `provenance/manuscript-anchor.json` keeps the file hashes of `edf7085f`.

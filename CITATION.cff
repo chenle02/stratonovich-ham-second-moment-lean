@@ -48,6 +48,9 @@ references:
       - type: other
         value: "arXiv:2611.23014"
         description: "arXiv preprint"
+      - type: doi
+        value: "10.5281/zenodo.24487740"
+        description: "Zenodo archive of the book's release 1.2.0, which pins this companion's v0.11.0"
     url: "https://arxiv.org/abs/2611.23014"
     authors:
       - family-names: "Chen"
