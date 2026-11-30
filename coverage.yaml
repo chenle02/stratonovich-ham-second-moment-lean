@@ -2938,7 +2938,7 @@ rows:
   - stratonovich-ham-second-moment-lean/mild-interface-envelope-target
   - stratonovich-ham-second-moment-lean/cleanup-wrappers-rho-gt-kappa-l20
   - stratonovich-ham-second-moment-lean/cleanup-wrappers-envelope-paper-l20
-  note: 'Wrapper CleanupWrappers.envelope_paper_l20 (d = 1, 2, 3; K before t and the field): E:homogeneous-envelope, every source field, E u^2 <= B_K(t), E:envelope-growth, rho > kappa. Predecessor SourceFinal.envelope_paper_l19. Retained: envelope_paper MixedMoment and hPE (proved), _l17 MixedMoment; diagram steps hPE or hB; envelope_moments_of_diagrams MixedMoment and a diagram bound. M9, M4, M7, M8, M1.'
+  note: 'CleanupWrappers.envelope_paper_l20 (d = 1, 2, 3; K before t): per source field the moment bounds of E:homogeneous-envelope, E u^2 <= B_K(t), E:envelope-growth, rho > kappa; the diagram bound itself: SourceFinal.homogeneous_diagrams. Retained: envelope_paper (MixedMoment, hPE proved), _l17 (MixedMoment); steps hPE/hB; envelope_moments_of_diagrams (MixedMoment, diagram bound). M9, M4, M7, M8, M1.'
 - paper:
     number: Proposition P:finite-gaussian-matrix
     title: Finite Gaussian matrix moment

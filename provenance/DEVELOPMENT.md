@@ -11,13 +11,44 @@ commit each release reproduces, and exactly what changed between the two.
 
 | Repository | Visibility | Contents |
 |---|---|---|
-| `chenle02/stratonovich-ham-second-moment-lean` (this one) | public | per release: the release tree in one commit and the commit after it, which adds only the receipts that bind the release tree commit; the release tag marks that commit or a documentation-only descendant of it (`v0.9.0`, `v0.10.0`, `v0.11.0`); documentation-only commits in between |
-| `chenle02/stratonovich-ham-second-moment-lean-dev` | private | the full development history (754 commits reachable from the `v0.11.0` development commit below, and the wave branches), the milestone tags, and the receipts of every gated development commit |
+| `chenle02/stratonovich-ham-second-moment-lean` (this one) | public | per release: the release tree in one commit and the commit after it, which adds only the receipts that bind the release tree commit; the release tag marks that commit or a documentation-only descendant of it (`v0.9.0`, `v0.10.0`, `v0.11.0`, `v0.11.1`); documentation-only commits in between |
+| `chenle02/stratonovich-ham-second-moment-lean-dev` | private | the full development history (763 commits reachable from the `v0.11.1` development commit below, and the wave branches), the milestone tags, and the receipts of every gated development commit |
 | `chenle02/stratonovich-ham-second-moment` | public (history rewritten; its `history/commit-map.tsv` maps original revisions to public commits) | the manuscript and the complete development history of the paper, including the record of the Lean work (`lean-progress/PROGRESS.md`) and the correspondence reviews (`reviews/`) |
 
 The development history is not published here because its early commits
 contain machine-local paths and account names that the release tree does not
 need. Nothing in the release tree depends on that history.
+
+## The development commit release `v0.11.1` reproduces
+
+| | Commit | Tree |
+|---|---|---|
+| release development commit (branch `main`) | `eaaf9719885db3e9f2982ca4620452ab477c19a4` | `ff279d7518cf37489983771418a58514fe9af532` |
+
+`coverage.yaml` follows development commit `42a2e74`, a documentation-only
+successor of `eaaf971` (the note of the `P:envelope` row, from the same
+statement review).
+
+`v0.11.1` is a patch release. Its tree is the `v0.11.0` tree with the
+changes of development commit `eaaf971`: `b3cfb5a`, the merge of the
+maintenance branch (`9a2e3fc`, `ee01e89`) that gives 23 retained claims a
+`hypotheses` list in `claims.yaml` naming the Prop assumption of the package
+their Lean statement takes (`DiagramModel.MixedMoment` on 20 of them,
+`LowAlphaUpper.FirstMomentSeries` on 5 and `LowAlphaUpper.SpatialMax` on 6),
+and on top of it the two documentation repairs of the statement review of
+`v0.11.1`: the docstring of `LowAlphaUpper.SpatialMax` (in the library and in
+its `ChallengeDefs/` mirror) and the summary of the claim
+`SourceFinal.envelope_moments_of_diagrams`, with its copies in the comparator
+scaffold, its two manual comparator files, `Challenge.lean` and
+`Solution.lean`. Of the 3502 `.lean` files, 3496 are byte-identical to
+`v0.11.0`'s tree commit and 6 differ in comments only (checked mechanically:
+equal token streams with comments removed); all 3502 are byte-identical to
+`eaaf971`. `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`, the
+comparator configurations and `lean-pkg-signoff.json` are unchanged. Since
+`claims.yaml` and the comparator files are build inputs, `v0.11.1` has its
+own receipts. The other development commits since `v0.11.0`'s (`5bcae00`,
+`29360c3`, `f495102`, `57945f0`) only mirror documentation that this
+repository already carries.
 
 ## The development commit release `v0.11.0` reproduces
 
@@ -185,13 +216,13 @@ their logs, for 32 development commits) are kept as development evidence;
 they do not bind any commit of this repository. A receipt names the commit
 it binds, so the receipts of a release tree commit are added by the commit
 after it: for `v0.9.0` the files whose 12-hex prefix is the root commit, for
-`v0.10.0` and `v0.11.0` the files whose 12-hex prefix is the parent of the
-commit that adds them (`c8d8e0706afb` and `4d0e11cec4f6`).
+`v0.10.0`, `v0.11.0` and `v0.11.1` the files whose 12-hex prefix is the parent of the
+commit that adds them (`c8d8e0706afb`, `4d0e11cec4f6` and `787752897404`).
 
 ## Milestone tags
 
 The milestone tags are annotated tags in the development repository. This
-repository carries only the release tags `v0.9.0`, `v0.10.0` and `v0.11.0`.
+repository carries only the release tags `v0.9.0`, `v0.10.0`, `v0.11.0` and `v0.11.1`.
 
 | Tag (development repository) | Commit |
 |---|---|
@@ -296,7 +327,9 @@ commit (`.lean-receipts/ed66b5bc05fe-*`) stay.
 with the bookkeeping changes above, and re-anchors every manuscript line
 citation to the manuscript's release revision `39f2597a`. `v0.11.0` is the
 wave-L15 to wave-L21 gates, the end point of the Lean work, and re-anchors
-every manuscript line citation to `edf7085f` (book 1.1.3). A later `v1.0.0`
+every manuscript line citation to `edf7085f` (book 1.1.3). `v0.11.1` lists
+the named assumptions of 23 retained claims in `claims.yaml`, with Lean
+changes in comments only. A later `v1.0.0`
 is planned once the manuscript is posted, so that the companion can cite its
 public version. The Lake package
 version in `lakefile.toml` is still `0.1.0`: the lakefile is a build input

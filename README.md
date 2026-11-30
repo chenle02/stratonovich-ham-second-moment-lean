@@ -13,7 +13,7 @@ release 1.2.0, which pins this companion's `v0.11.0` in its Appendices F and G, 
 
 [![Lean](https://img.shields.io/badge/Lean-v4.35.0-153e63)](lean-toolchain)
 [![Mathlib](https://img.shields.io/badge/Mathlib-56a0058-153e63)](https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679)
-[![Release](https://img.shields.io/badge/release-v0.11.0-153e63)](https://github.com/chenle02/stratonovich-ham-second-moment-lean/releases/tag/v0.11.0)
+[![Release](https://img.shields.io/badge/release-v0.11.1-153e63)](https://github.com/chenle02/stratonovich-ham-second-moment-lean/releases/tag/v0.11.1)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24199104.svg)](https://doi.org/10.5281/zenodo.24199104)
 [![License](https://img.shields.io/badge/license-Apache--2.0-153e63)](LICENSE)
 [![sorry](https://img.shields.io/badge/library%20sorry-0-153e63)](#verification-record)
@@ -63,10 +63,24 @@ It shows that `log E[u(t,x)²]` grows on the scale `t^κ`, with
 | Axioms | proof library: only `propext`, `Classical.choice`, `Quot.sound`; no `sorry` (`Challenge.lean`, the comparator's statement file, states each compared theorem with `sorry` by design) |
 | Negative controls, refutations, audit files | 68, 372, 137 |
 | Pinned toolchain | Lean `4.35.0`, Mathlib `56a0058` |
-| Verified state | the wave-L15 to wave-L21 gates (development commit `38a3e00`, the wave-L21 gate), with every manuscript line citation re-anchored to manuscript revision `edf7085f` (book 1.1.3); the receipts that bind this release's tree commit are added by the commit after it |
+| Verified state | the wave-L15 to wave-L21 gates (development commit `38a3e00`, the wave-L21 gate), with every manuscript line citation re-anchored to manuscript revision `edf7085f` (book 1.1.3); `v0.11.1` lists the named assumptions of 23 retained claims in `claims.yaml` (Lean changes in comments only); the receipts that bind this release's tree commit are added by the commit after it |
 | Correspondence to the paper | AI review from a different model family, accepted by the author; not a human verification |
 
 ## This release
+
+`v0.11.1` is a patch release of `v0.11.0`. In it `claims.yaml` lists,
+under `hypotheses`, the named assumptions of 23 retained claims whose Lean
+statements take a named Prop assumption of the package
+(`DiagramModel.MixedMoment`, `LowAlphaUpper.FirstMomentSeries` and
+`LowAlphaUpper.SpatialMax`), so that each such claim names what it assumes.
+No Lean statement or proof changed and the comparator configurations are
+unchanged; lean-pkg's unlisted-assumption warnings drop from 830 to 799.
+Its tree is the `v0.11.0` tree with the `claims.yaml` of development commit `eaaf971`,
+with two documentation repairs from its statement review (the docstring of
+`LowAlphaUpper.SpatialMax`, and the summary of the claim
+`SourceFinal.envelope_moments_of_diagrams` with its comparator copies; both
+in comments and summary text only), followed by a receipts commit. The rest
+of this section describes `v0.11.0`, whose content `v0.11.1` keeps.
 
 `v0.11.0` is the wave-L15 to wave-L21 gates (waves L15 to L21 since
 `v0.10.0`), the end point of the Lean work: after wave L21 the author
@@ -791,7 +805,7 @@ Each milestone is the commit where the author closed a gate. The milestone
 tags (`L0-companion-created`, `ledger-gate`, `L1-gate` ... `L21-gate`,
 `reanchor-975feb3`) live in the private development repository and are listed
 with their commits in [COMPLETION.md](COMPLETION.md); this repository carries
-only the release tags `v0.9.0`, `v0.10.0` and `v0.11.0`.
+only the release tags `v0.9.0`, `v0.10.0`, `v0.11.0` and `v0.11.1`.
 
 | Tag | Commit | Date | Manuscript | Claims | Theorems | Coverage rows (same / inputs / outside) | Milestone |
 |---|---|---|---|---|---|---|---|
@@ -1178,13 +1192,13 @@ keep their revisions.
 for a release's tree commit cannot be part of that commit: a lower-tier
 receipt and a comparator receipt are cut at the tree commit and added, with
 nothing else, by the commit after it; the release tag marks that commit or a
-documentation-only descendant of it. For `v0.11.0` they are the files in
-`.lean-receipts/` whose 12-hex prefix is `4d0e11cec4f6`, the release tree
+documentation-only descendant of it. For `v0.11.1` they are the files in
+`.lean-receipts/` whose 12-hex prefix is `787752897404`, the release tree
 commit. The comparator receipt covers both configurations, `comparator.json`
 (2056 theorems credited to coverage rows) and `comparator-helpers.json`
-(3270 helper theorems, a smoke check). The receipts of `v0.10.0`'s tree
-commit (prefix `c8d8e0706afb`) and of the `v0.9.0` root commit (prefix
-`ed66b5bc05fe`) stay; the other receipts in `.lean-receipts/` bind commits
+(3270 helper theorems, a smoke check). The receipts of the tree commits of
+`v0.11.0` (prefix `4d0e11cec4f6`) and `v0.10.0` (prefix `c8d8e0706afb`) and
+of the `v0.9.0` root commit (prefix `ed66b5bc05fe`) stay; the other receipts in `.lean-receipts/` bind commits
 of the development repository and are kept as evidence.
 
 **Development record.**
