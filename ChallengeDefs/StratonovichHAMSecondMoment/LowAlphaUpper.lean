@@ -55,7 +55,7 @@ def kappa (α α₀ : ℝ) : ℝ := (4 - α - α₀) / (3 - α)
 
 /-! ### The spatial maximum -/
 
-/-- Auxiliary predicate (proved in each case below, never assumed): the model's
+/-- Auxiliary predicate (proved for the concrete covariance cases below; taken as an input by the generic estimates): the model's
 spatial part with noise width `ε > 0` is at most `K^k T^{bk}/k^{bk}` for every
 `k ≥ 1`, split, pairing and positive increments with `Σ_l h_l ≤ 2T`
 (`E:d1-spatial-max` and its general-`d` analogue, main TeX lines 5759-5769). -/

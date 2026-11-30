@@ -23287,6 +23287,7 @@ claims:
   keywords: [named-input, diagram-limit]
   file: StratonovichHAMSecondMoment/D1Upper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/d1-upper-coeff-a-lim-le-of-forall
   decl: StratonovichHAMSecondMoment.D1Upper.coeffALim_le_of_forall
   kind: theorem
@@ -23322,6 +23323,7 @@ claims:
   keywords: [moment-bound, series-bound]
   file: StratonovichHAMSecondMoment/D1Upper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/d1-upper-second-moment-riesz-le
   decl: StratonovichHAMSecondMoment.D1Upper.secondMoment_riesz_le
   kind: theorem
@@ -23329,6 +23331,7 @@ claims:
   keywords: [moment-bound, riesz-covariance]
   file: StratonovichHAMSecondMoment/D1Upper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/d1-upper-second-moment-white-le
   decl: StratonovichHAMSecondMoment.D1Upper.secondMoment_white_le
   kind: theorem
@@ -23336,6 +23339,7 @@ claims:
   keywords: [moment-bound, white-noise]
   file: StratonovichHAMSecondMoment/D1Upper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/d1-upper-d1-upper-paper-riesz
   decl: StratonovichHAMSecondMoment.D1Upper.d1_upper_paper_riesz
   kind: theorem
@@ -23343,6 +23347,7 @@ claims:
   keywords: [paper-wrapper, riesz-covariance, moment-bound]
   file: StratonovichHAMSecondMoment/D1Upper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/d1-upper-d1-upper-paper-white
   decl: StratonovichHAMSecondMoment.D1Upper.d1_upper_paper_white
   kind: theorem
@@ -23350,6 +23355,7 @@ claims:
   keywords: [paper-wrapper, white-noise, moment-bound]
   file: StratonovichHAMSecondMoment/D1Upper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/d1-upper-cov-eps-smul
   decl: StratonovichHAMSecondMoment.D1Upper.covEps_smul
   kind: theorem
@@ -23540,6 +23546,7 @@ claims:
   keywords: [coefficient-bound]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.LowAlphaUpper.SpatialMax]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-coeff-a-lim-le
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.coeffALim_le
   kind: theorem
@@ -23547,6 +23554,7 @@ claims:
   keywords: [coefficient-bound, diagram-limit]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.LowAlphaUpper.SpatialMax]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-coeff-factorial-le
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.coeff_factorial_le
   kind: theorem
@@ -23561,6 +23569,7 @@ claims:
   keywords: [moment-bound]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment, StratonovichHAMSecondMoment.LowAlphaUpper.SpatialMax]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-first-moment-series
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.FirstMomentSeries
   kind: definition
@@ -23575,6 +23584,7 @@ claims:
   keywords: [one-chain, coefficient-bound]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.LowAlphaUpper.SpatialMax]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-first-moment-le
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.firstMoment_le
   kind: theorem
@@ -23582,6 +23592,7 @@ claims:
   keywords: [first-moment, moment-bound]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment, StratonovichHAMSecondMoment.LowAlphaUpper.FirstMomentSeries, StratonovichHAMSecondMoment.LowAlphaUpper.SpatialMax]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-c1-eq
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.C1_eq
   kind: theorem
@@ -23617,6 +23628,7 @@ claims:
   keywords: [paper-wrapper, moment-bound]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-first-calibration-of-spatial-max
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.first_calibration_of_spatialMax
   kind: theorem
@@ -23624,6 +23636,7 @@ claims:
   keywords: [first-moment]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: internal
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment, StratonovichHAMSecondMoment.LowAlphaUpper.FirstMomentSeries, StratonovichHAMSecondMoment.LowAlphaUpper.SpatialMax]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-first-calibration-paper
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.first_calibration_paper
   kind: theorem
@@ -23631,6 +23644,7 @@ claims:
   keywords: [paper-wrapper, first-moment]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment, StratonovichHAMSecondMoment.LowAlphaUpper.FirstMomentSeries]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-first-calibration-riesz-paper
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.first_calibration_riesz_paper
   kind: theorem
@@ -23638,6 +23652,7 @@ claims:
   keywords: [paper-wrapper, first-moment, riesz-covariance]
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment, StratonovichHAMSecondMoment.LowAlphaUpper.FirstMomentSeries]
 - id: stratonovich-ham-second-moment-lean/low-alpha-upper-first-calibration-white-paper
   decl: StratonovichHAMSecondMoment.LowAlphaUpper.first_calibration_white_paper
   kind: theorem
@@ -23646,6 +23661,7 @@ claims:
   file: StratonovichHAMSecondMoment/LowAlphaUpper.lean
   status: reusable
 # OrderTwoDiagrams
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment, StratonovichHAMSecondMoment.LowAlphaUpper.FirstMomentSeries]
 - id: stratonovich-ham-second-moment-lean/order-two-diagrams-lintegral-ioo-of-real
   decl: StratonovichHAMSecondMoment.OrderTwoDiagrams.lintegral_Ioo_ofReal
   kind: theorem
@@ -24304,6 +24320,7 @@ claims:
   keywords: [white-noise, paper-wrapper, mixed-moment]
   file: StratonovichHAMSecondMoment/OrderTwoDiagrams.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/order-two-diagrams-riesz-diagram-limit
   decl: StratonovichHAMSecondMoment.OrderTwoDiagrams.RieszDiagramLimit
   kind: definition
@@ -24319,6 +24336,7 @@ claims:
   file: StratonovichHAMSecondMoment/OrderTwoDiagrams.lean
   status: reusable
 # RieszFourDiagrams
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/riesz-four-diagrams-r-phi-of-nonneg
   decl: StratonovichHAMSecondMoment.RieszFourDiagrams.rPhi_of_nonneg
   kind: theorem
@@ -24851,6 +24869,7 @@ claims:
   keywords: [riesz-diagram, paper-wrapper, mixed-moment]
   file: StratonovichHAMSecondMoment/RieszFourDiagrams.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/riesz-four-diagrams-riesz-four-paper
   decl: StratonovichHAMSecondMoment.RieszFourDiagrams.riesz_four_paper
   kind: theorem
@@ -39145,6 +39164,7 @@ claims:
   keywords: [mixed-moment, diagram-limit]
   file: StratonovichHAMSecondMoment/HomogeneousEnvelope.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/homogeneous-envelope-le-mul-i-inf
   decl: StratonovichHAMSecondMoment.HomogeneousEnvelope.le_mul_iInf
   kind: theorem
@@ -39209,6 +39229,7 @@ claims:
   keywords: [mixed-moment, series-bound]
   file: StratonovichHAMSecondMoment/CrudeCorrected.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/crude-corrected-crude-corrected-paper
   decl: StratonovichHAMSecondMoment.CrudeCorrected.crude_corrected_paper
   kind: theorem
@@ -44306,13 +44327,15 @@ claims:
   keywords: [crude-corrected, moment-step, diagram-bound]
   file: StratonovichHAMSecondMoment/SourceFinal.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/source-final-envelope-moments-of-diagrams
   decl: StratonovichHAMSecondMoment.SourceFinal.envelope_moments_of_diagrams
   kind: theorem
-  summary: "Any d: from MixedMoment (h), K > 0, beta > 2, t > 0 and sum over Pi2 m n <= #Pi2 m n K^k e^(2 theta t) theta^(-beta k) at every eps: the same bound for E[X_m X_n] (m + n = 2k >= 2, theta > 0) and E v^2 <= BK K beta t."
+  summary: "Any d: from MixedMoment (h), K > 0, beta > 2, t > 0 and sum over Pi2 m n <= #Pi2 m n K^k e^(2 theta t) theta^(-beta k) for every eps > 0, m + n = 2k with k >= 1 and theta > 0: the same bound for E[X_m X_n] and E v^2 <= BK K beta t."
   keywords: [homogeneous-envelope, moment-step, b-envelope]
   file: StratonovichHAMSecondMoment/SourceFinal.lean
   status: reusable
+  hypotheses: [StratonovichHAMSecondMoment.DiagramModel.MixedMoment]
 - id: stratonovich-ham-second-moment-lean/source-final-homogeneous-diagrams
   decl: StratonovichHAMSecondMoment.SourceFinal.homogeneous_diagrams
   kind: theorem
