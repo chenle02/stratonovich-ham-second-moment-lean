@@ -427,13 +427,13 @@ keep their revisions.</p>
 for a release's tree commit cannot be part of that commit: a lower-tier
 receipt and a comparator receipt are cut at the tree commit and added, with
 nothing else, by the commit after it; the release tag marks that commit or a
-documentation-only descendant of it. For <code>v0.11.0</code> they are the files in
-<code>.lean-receipts/</code> whose 12-hex prefix is <code>4d0e11cec4f6</code>, the release tree
+documentation-only descendant of it. For <code>v0.11.1</code> they are the files in
+<code>.lean-receipts/</code> whose 12-hex prefix is <code>787752897404</code>, the release tree
 commit. The comparator receipt covers both configurations, <code>comparator.json</code>
 (2056 theorems credited to coverage rows) and <code>comparator-helpers.json</code>
-(3270 helper theorems, a smoke check). The receipts of <code>v0.10.0</code>'s tree
-commit (prefix <code>c8d8e0706afb</code>) and of the <code>v0.9.0</code> root commit (prefix
-<code>ed66b5bc05fe</code>) stay; the other receipts in <code>.lean-receipts/</code> bind commits
+(3270 helper theorems, a smoke check). The receipts of the tree commits of
+<code>v0.11.0</code> (prefix <code>4d0e11cec4f6</code>) and <code>v0.10.0</code> (prefix <code>c8d8e0706afb</code>) and
+of the <code>v0.9.0</code> root commit (prefix <code>ed66b5bc05fe</code>) stay; the other receipts in <code>.lean-receipts/</code> bind commits
 of the development repository and are kept as evidence.</p>
 <p><strong>Development record.</strong></p>
 <p>Commit <code>8f51004</code> (the wave-L13 and wave-L14 gates) has both lean-pkg receipts in

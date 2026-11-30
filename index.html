@@ -78,7 +78,7 @@
 <p>The book has its own site: <a href="https://chenle02.github.io/stratonovich-ham-second-moment/">https://chenle02.github.io/stratonovich-ham-second-moment/</a>.</p>
 <p><a href="https://github.com/chenle02/stratonovich-ham-second-moment-lean/blob/main/lean-toolchain"><img alt="Lean" src="https://img.shields.io/badge/Lean-v4.35.0-153e63" /></a>
 <a href="https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679"><img alt="Mathlib" src="https://img.shields.io/badge/Mathlib-56a0058-153e63" /></a>
-<a href="https://github.com/chenle02/stratonovich-ham-second-moment-lean/releases/tag/v0.11.0"><img alt="Release" src="https://img.shields.io/badge/release-v0.11.0-153e63" /></a>
+<a href="https://github.com/chenle02/stratonovich-ham-second-moment-lean/releases/tag/v0.11.1"><img alt="Release" src="https://img.shields.io/badge/release-v0.11.1-153e63" /></a>
 <a href="https://doi.org/10.5281/zenodo.24199104"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24199104.svg" /></a>
 <a href="https://github.com/chenle02/stratonovich-ham-second-moment-lean/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-153e63" /></a>
 <a href="trust.html#verification-record"><img alt="sorry" src="https://img.shields.io/badge/library%20sorry-0-153e63" /></a>
@@ -143,7 +143,7 @@ ledger's author), <strong>not by human verification</strong>; see <a href="trust
 </tr>
 <tr>
 <td>Verified state</td>
-<td>the wave-L15 to wave-L21 gates (development commit <code>38a3e00</code>, the wave-L21 gate), with every manuscript line citation re-anchored to manuscript revision <code>edf7085f</code> (book 1.1.3); the receipts that bind this release's tree commit are added by the commit after it</td>
+<td>the wave-L15 to wave-L21 gates (development commit <code>38a3e00</code>, the wave-L21 gate), with every manuscript line citation re-anchored to manuscript revision <code>edf7085f</code> (book 1.1.3); <code>v0.11.1</code> lists the named assumptions of 23 retained claims in <code>claims.yaml</code> (Lean changes in comments only); the receipts that bind this release's tree commit are added by the commit after it</td>
 </tr>
 <tr>
 <td>Correspondence to the paper</td>
@@ -152,6 +152,19 @@ ledger's author), <strong>not by human verification</strong>; see <a href="trust
 </tbody>
 </table>
 <h2 id="this-release">This release</h2>
+<p><code>v0.11.1</code> is a patch release of <code>v0.11.0</code>. In it <code>claims.yaml</code> lists,
+under <code>hypotheses</code>, the named assumptions of 23 retained claims whose Lean
+statements take a named Prop assumption of the package
+(<code>DiagramModel.MixedMoment</code>, <code>LowAlphaUpper.FirstMomentSeries</code> and
+<code>LowAlphaUpper.SpatialMax</code>), so that each such claim names what it assumes.
+No Lean statement or proof changed and the comparator configurations are
+unchanged; lean-pkg's unlisted-assumption warnings drop from 830 to 799.
+Its tree is the <code>v0.11.0</code> tree with the <code>claims.yaml</code> of development commit <code>eaaf971</code>,
+with two documentation repairs from its statement review (the docstring of
+<code>LowAlphaUpper.SpatialMax</code>, and the summary of the claim
+<code>SourceFinal.envelope_moments_of_diagrams</code> with its comparator copies; both
+in comments and summary text only), followed by a receipts commit. The rest
+of this section describes <code>v0.11.0</code>, whose content <code>v0.11.1</code> keeps.</p>
 <p><code>v0.11.0</code> is the wave-L15 to wave-L21 gates (waves L15 to L21 since
 <code>v0.10.0</code>), the end point of the Lean work: after wave L21 the author
 planned no further proof waves. Its tree is the tree of development commit
