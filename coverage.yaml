@@ -7,6 +7,9 @@ schema: coverage/1
 package: stratonovich-ham-second-moment-lean
 kind: paper
 stack: lts-2026.10
+compute:
+- cluster: easley
+  jobs: [slurm-5695604, slurm-5696226]
 manuscript:
   title: "Stratonovich Waves Driven by Space-Time Gaussian Noise: Second Moment and Exact Asymptotics"
   version:
