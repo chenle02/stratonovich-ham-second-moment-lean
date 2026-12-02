@@ -3,7 +3,7 @@
   "manuscript": {
     "title": "Stratonovich Waves Driven by Space-Time Gaussian Noise: Second Moment and Exact Asymptotics",
     "author": "Le Chen",
-    "status": "in preparation (not yet posted)",
+    "status": "public: arXiv preprint 2611.23014, https://arxiv.org/abs/2611.23014 (version 1 is book release 1.0.0); book releases archived on Zenodo (all versions: doi:10.5281/zenodo.24342309). The revision below is book release 1.1.3; the current release is 1.2.0 (doi:10.5281/zenodo.24487740), which moves no cited line (see book_release_notes)",
     "revision": "edf7085f2ff0cbe169ea4616202ae90f38a15e4f",
     "tex_sources": [
       {
