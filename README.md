@@ -1400,9 +1400,9 @@ Apache-2.0; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 
 ## Attribution and acknowledgments
 
-AI coding assistants helped write the Lean code and documentation. Lean's
-kernel checked the proofs. The mathematical correspondence is the author's
-responsibility.
+AI coding assistants helped write the Lean code and documentation
+under Le Chen's direction. Lean's kernel checked the proofs. The
+mathematical correspondence is the author's responsibility.
 
 Developed and verified with [lean-pkg](https://github.com/lean-pkg/lean-pkg)
 ([doi:10.5281/zenodo.23272098](https://doi.org/10.5281/zenodo.23272098)).
